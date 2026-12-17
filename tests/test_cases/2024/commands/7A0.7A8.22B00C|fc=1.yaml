@@ -12,3 +12,9 @@ test_cases:
   response: |-
     7A8100B62B00C030000
     7A8210040000000AAAA
+- expected_values:
+    CEED_HEATED_WHEEL: 0
+    CEED_HEATED_WHEEL_ALT: 0
+  response: |-
+    7A8100B62B00C030000
+    7A8210080000000AAAA
