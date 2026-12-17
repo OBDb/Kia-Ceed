@@ -1,11 +1,17 @@
 command_id: 7E0.0167
 test_cases:
 - expected_values:
-    ECT_1: 57
+    ECT_1: 46
     ECT_1_SUP: 1
-    ECT_2: 51
+    ECT_2: 45
     ECT_2_SUP: 1
-  response: 7E805416703615B
+  response: '7E8054167035655'
+- expected_values:
+    ECT_1: 47
+    ECT_1_SUP: 1
+    ECT_2: 40
+    ECT_2_SUP: 1
+  response: '7E8054167035750'
 - expected_values:
     ECT_1: 65
     ECT_1_SUP: 1
