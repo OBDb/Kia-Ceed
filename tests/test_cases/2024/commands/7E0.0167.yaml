@@ -7,14 +7,14 @@ test_cases:
     ECT_2_SUP: 1
   response: 7E8054167033D37
 - expected_values:
-    ECT_1: 76
+    ECT_1: 78
     ECT_1_SUP: 1
-    ECT_2: 69
+    ECT_2: 72
     ECT_2_SUP: 1
-  response: 7E805416703746D
+  response: '7E8054167037670'
 - expected_values:
-    ECT_1: 76
+    ECT_1: 78
     ECT_1_SUP: 1
-    ECT_2: 70
+    ECT_2: 75
     ECT_2_SUP: 1
-  response: 7E805416703746E
+  response: '7E8054167037673'
