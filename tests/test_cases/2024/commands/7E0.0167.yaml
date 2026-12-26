@@ -9,12 +9,12 @@ test_cases:
 - expected_values:
     ECT_1: 78
     ECT_1_SUP: 1
-    ECT_2: 72
-    ECT_2_SUP: 1
-  response: '7E8054167037670'
-- expected_values:
-    ECT_1: 78
-    ECT_1_SUP: 1
     ECT_2: 75
     ECT_2_SUP: 1
   response: '7E8054167037673'
+- expected_values:
+    ECT_1: 80
+    ECT_1_SUP: 1
+    ECT_2: 74
+    ECT_2_SUP: 1
+  response: '7E8054167037872'
